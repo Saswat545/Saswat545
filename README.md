@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, I'm Saswat Khandai 👋
+# Hi there, I'm Saswat 👋
 
 <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Data+Scientist+%7C+ML+Engineer;Fraud+%26+Risk+Analytics+Specialist;Building+Production-Grade+ML+Systems;QtHack04+%F0%9F%A5%88+2nd+Prize+Winner" alt="Typing SVG" />
 
