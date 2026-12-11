@@ -1,95 +1,54 @@
 <div align="center">
-
-# Hi there, I'm Saswat 👋
-
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Data+Scientist+%7C+ML+Engineer;Fraud+%26+Risk+Analytics+Specialist;Building+Production-Grade+ML+Systems;QtHack04+%F0%9F%A5%88+2nd+Prize+Winner" alt="Typing SVG" />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-khandai-417a81388)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saswatkhandai@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=Saswat545&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS)
-
+  <a href="https://saswatportfolio.vercel.app/"><img src="./cards/hero.svg" width="100%" alt="Saswat Khandai — AI and ML engineering, applied research, B.Tech IT at SRMIST" /></a>
+  <p>
+    <a href="https://saswatportfolio.vercel.app/"><strong>Portfolio</strong></a> ·
+    <a href="https://saswatportfolio.vercel.app/resume"><strong>Resume</strong></a> ·
+    <a href="https://www.linkedin.com/in/saswatkhandai/">LinkedIn</a> ·
+    <a href="mailto:saswatkhandai@gmail.com">Email</a>
+  </p>
+  <img src="./cards/heatmap.svg" width="100%" alt="Public GitHub contribution calendar in green" />
+  <img src="./cards/activity.svg" width="100%" alt="Monthly GitHub contributions, active days, current and longest streak, busiest day" />
 </div>
+
+## What I build
+
+I'm a third-year Information Technology student at SRM Institute of Science and Technology, Chennai. I work at the intersection of **machine learning, AI infrastructure, and applied research** — with an emphasis on reproducible evaluation, explainable systems and usable engineering.
+
+<div align="center">
+  <a href="https://github.com/Saswat545/Sentinelx"><img src="./cards/systems.svg" width="32.5%" alt="AI systems: SentinelX, 53 engineered risk features" /></a>
+  <a href="https://github.com/Saswat545/AeroTwin"><img src="./cards/research.svg" width="32.5%" alt="Research: AeroTwin, 285 ultrasonic acquisitions" /></a>
+  <a href="https://github.com/Saswat545/TravelPilot"><img src="./cards/engineering.svg" width="32.5%" alt="Engineering: TravelPilot, seven schedule-repair tests" /></a>
+</div>
+
+## Selected engineering & research
+
+<div align="center">
+  <a href="https://github.com/Saswat545/Sentinelx"><img src="./cards/sentinelx.svg" width="49%" alt="SentinelX — smart contract risk classification and explainability" /></a>
+  <a href="https://github.com/Saswat545/ResolveAI"><img src="./cards/resolveai.svg" width="49%" alt="ResolveAI — evidence-aware hybrid retrieval" /></a>
+  <a href="https://github.com/Saswat545/AeroTwin"><img src="./cards/aerotwin.svg" width="49%" alt="AeroTwin — guided-wave structural health monitoring" /></a>
+  <a href="https://github.com/Saswat545/TravelPilot"><img src="./cards/travelpilot.svg" width="49%" alt="TravelPilot — agentic itinerary planning and repair" /></a>
+  <a href="https://github.com/Saswat545/QtHack04-Thermal-Noise-Analyzer"><img src="./cards/thermal.svg" width="49%" alt="Thermal Noise Analyzer — quantum-classical noise simulation" /></a>
+  <a href="https://github.com/Saswat545/air-pollution-monitoring-system"><img src="./cards/airquality.svg" width="49%" alt="Air Quality ML — urban air pollution analytics" /></a>
+</div>
+
+- **[SentinelX](https://sentinelx.site/)** — explainable Ethereum contract risk detection.
+- **[ResolveAI](https://saswat545.github.io/ResolveAI/)** — hybrid search, evidence verification and abstention when evidence is insufficient.
+- **[AeroTwin](https://saswat545.github.io/AeroTwin/)** — research on guided-wave damage detection and localization.
+- More experiments: [StatFlow](https://github.com/Saswat545/StatFlow-Probability-Distribution-Visualizer) · [Autism ML](https://github.com/Saswat545/Autism-ML-Project).
+
+## Highlights
+
+- **Amazon ML Challenge** — top 500 among 90,000+ teams.
+- **QtHack04** — second prize, ₹25,000 team award for a thermal noise visual analyzer.
+- **RIT Quant-A-Thon** — sensor fusion and stealth detection; fused AUROC of 0.965.
+- **CHAT Club, SRMIST** — Design Team Head.
+
+## Toolkit
+
+**AI & data:** Python · NumPy · Pandas · scikit-learn · XGBoost · PyTorch · FAISS · SHAP · SQL  
+**Engineering:** FastAPI · REST APIs · Git/GitHub · React · MLflow · Docker  
+**Research:** experimental design · model evaluation · explainability · signal processing
 
 ---
 
-### 🧠 About Me
-
-- 🎓 B.Tech Information Technology student at **SRM Institute of Science and Technology, Chennai** (2024 – 2028)
-- 🔬 Focused on **machine learning, fraud/anomaly detection, and predictive modeling** — turning raw data into decisions
-- 🚀 Currently building **SentinelX**, a production-grade AI smart-contract security & risk-intelligence platform (XGBoost, 96%+ accuracy, FastAPI, SHAP)
-- 🏆 **QtHack04 2nd Prize Winner** (₹25,000) — led Team Code Dominion to build a quantum-classical Thermal Noise Visual Analyzer
-- 🎨 Designing Head & Student Coordinator at **CHAT Club**, Dept. of IT, SRMIST Ramapuram
-- 🌱 Currently deepening: Advanced SQL, GCP fundamentals, MLOps & SaaS deployment
-- 📫 Reach me at **saswatkhandai@gmail.com**
-
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,cpp,c,sql,fastapi,flask,react,nodejs,js,html,css,git,github,vscode,figma,tableau,powerbi,vercel&theme=dark" />
-
-</div>
-
-**ML & Data:** Pandas · NumPy · Scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn
-**Quantum Computing:** Qiskit · PennyLane
-**Other:** Power BI · Tableau · Excel (Pivot Tables, VLOOKUP) · Canva
-
----
-
-### 🚀 Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **[SentinelX](https://github.com/Saswat545/Sentinelx)** *(formerly RugGuard)* | AI-powered smart-contract risk platform — 96%+ accuracy XGBoost model across 53 engineered security features, SHAP explainability, FastAPI backend live on Render | `XGBoost` `FastAPI` `SHAP` `Python` |
-| **Thermal Noise Visual Analyzer** 🏆 *QtHack04 2nd Prize* | Simulation bridging classical Johnson–Nyquist and quantum Callen–Welton noise models, with a QRNG module | `Flask` `Qiskit` `PennyLane` |
-| **AQI Monitoring & Analysis System** | Longitudinal air-quality analytics across 20+ locations and 5+ years of pollutant data, with time-series and outlier detection | `Python` `Pandas` `Time-Series` |
-| **Nyaya AI** | Full-stack multilingual AI legal advisor for Indian citizens using predicate logic, forward chaining, BFS, and CSP | `React` `Node.js` `AI` |
-| **StatFlow** | Interactive probability distribution visualizer (Binomial, Poisson, Exponential, Normal), deployed on Vercel | `JS` `Chart.js` `MathJax` |
-| **[CODSOFT](https://github.com/Saswat545/CODSOFT)** | Internship task submissions and mini-projects | `Python` |
-
----
-
-### 🏆 Achievements & Certifications
-
-- 🥈 **QtHack04 — 2nd Prize Winner**, SRMIST Kattankulathur (₹25,000 prize pool, selected for hardware development funding)
-- 📜 Deloitte Australia — Data Analytics Job Simulation
-- 📜 AI Upskilling Certificate: Technical Foundations
-- 📜 Data Fundamentals Certificate
-- 🔄 In Progress: Advanced SQL · GCP Fundamentals
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Saswat545&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Saswat545&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-streak-stats.demolab.com/?user=Saswat545&theme=tokyonight&hide_border=true" />
-</div>
-
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Saswat545&theme=tokyonight&no-frame=true&row=1&column=7" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Saswat545&theme=tokyo-night&hide_border=true" />
-</div>
-
----
-
-<div align="center">
-
-### 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/saswat-khandai-417a81388)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:saswatkhandai@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Saswat545)
-
-*"Turning raw data into actionable, decision-ready insights."*
-
-</div>
+<sub>Designed to match my portfolio. SVG cards are generated from GitHub's public contribution calendar, with a daily refresh workflow and reduced-motion support. <a href="https://saswatportfolio.vercel.app/">Explore my portfolio →</a></sub>
